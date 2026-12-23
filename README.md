@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Fernanda Mella Ortiz
 
-<!--
-**fcmortiz/fcmortiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Program Manager in GTM, enablement and partner programs. Enterprise SaaS, MBA in Business Analytics (Hult), bilingual EN/ES, based in Boston.
 
-Here are some ideas to get you started:
+I use data and AI as practical tools: building prototypes, dashboards and small apps that help teams adopt new technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I've built
+- **[Clara IA](https://clara-ai-impact.lovable.app/)**: AI-adoption diagnostic and 90-day roadmap for companies in Chile
+- **[Hult Cup 2026](https://hultcup.com/)**: cross-campus World Cup prediction platform for Boston, London and Dubai, built on Vercel and Supabase
+- **Relay Pulse**: governed AI prototype connecting demand, inventory and community signals (React, TypeScript, Gemini)
+- Analytics work in SQL, Python, Tableau and Power BI
+
+**Tools:** SQL · Python · Tableau · Power BI · Supabase · Vercel · Lovable · Google AI Studio
+
+[Portfolio](https://fernandamellaportfolio.lovable.app/portfolio.html) · [LinkedIn](https://www.linkedin.com/in/fdamo)
